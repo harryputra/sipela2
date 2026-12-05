@@ -1,0 +1,63 @@
+/* assets/css/style.css - Gaya khusus SIPELA */
+:root {
+  --warna-primer:   #1F3A5F;
+  --warna-sekunder: #0E9F8E;
+  --warna-aksen:    #F4A21C;
+  --warna-latar:    #F5F7FA;
+  --warna-teks:     #2D3748;
+  --radius:         8px;
+}
+
+body {
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  background-color: var(--warna-latar);
+  color: var(--warna-teks);
+}
+
+h1, h2, h3 { font-family: 'Poppins', 'Segoe UI', sans-serif; font-weight: 600; }
+
+/* ---------- Warna dan tombol ---------- */
+.bg-primer { background-color: var(--warna-primer) !important; }
+.text-primer { color: var(--warna-primer); }
+
+.btn-sekunder {
+  background-color: var(--warna-sekunder);
+  color: #fff;
+  border-radius: var(--radius);
+}
+.btn-sekunder:hover { filter: brightness(0.9); color: #fff; }
+.btn-sekunder:disabled { background-color: #94a3b8; color: #fff; }
+
+.badge-aksen { background-color: var(--warna-aksen); color: #1a1a1a; }
+
+/* ---------- Hero ---------- */
+.hero {
+  background-color: var(--warna-primer); /* fallback bila gradasi tidak didukung */
+  background: linear-gradient(135deg, var(--warna-primer), var(--warna-sekunder));
+  color: #fff;
+  padding: 96px 0;
+}
+
+/* ---------- Kartu ---------- */
+.kartu-pelatihan {
+  border: none;
+  border-radius: var(--radius);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s;
+}
+.kartu-pelatihan:hover { transform: translateY(-4px); }
+
+.kartu-panel {
+  border: none;
+  border-radius: var(--radius);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+img { max-width: 100%; height: auto; }
+
+/* Penyesuaian untuk layar kecil (< 768 px) */
+@media (max-width: 767.98px) {
+  .hero { padding: 48px 0; text-align: center; }
+  .hero h1 { font-size: 1.75rem; }
+  .hero .btn { width: 100%; margin-bottom: 8px; }
+}
