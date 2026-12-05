@@ -4,10 +4,10 @@
 // dari tabel pelatihan melalui fungsi ambilPelatihan().
 //
 $judulHalaman = 'Beranda';
-require_once 'functions/init.php';
-$daftarPelatihan = ambilPelatihan();
+// require_once 'functions/init.php';
+// $daftarPelatihan = ambilPelatihan();
 include 'includes/header.php';
-$unggulan = array_slice($daftarPelatihan, 0, 3);
+// $unggulan = array_slice($daftarPelatihan, 0, 3);
 ?>
 <section class="hero">
   <div class="container">

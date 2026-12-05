@@ -4,10 +4,14 @@
 // Variabel $judulHalaman diisi oleh halaman pemanggil.
 // Variabel $base berisi awalan jalur relatif: '' untuk halaman di akar
 // proyek dan '../' untuk halaman di folder admin.
-
+$judulHalaman = $judulHalaman ?? 'SIPELA';
+$base         = $base ?? '';
+$halamanAktif = basename($_SERVER['PHP_SELF']);
 // Komponen aktif-nonaktif sesuai alur (subbab 2.6): menu Dasbor dan Keluar
 // hanya muncul bila admin sudah login, menu Login hanya muncul bila belum.
-
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
 ?>
 <!DOCTYPE html>
 <html lang="id">
