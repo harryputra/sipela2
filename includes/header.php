@@ -38,28 +38,28 @@ if (session_status() === PHP_SESSION_NONE) {
     <div class="collapse navbar-collapse" id="menuUtama">
       <ul class="navbar-nav ms-auto align-items-lg-center">
         <li class="nav-item">
-          <a class="nav-link <?= $halamanAktif === 'index.php' && $base === '' ? 'active' : '' ?>"
+          <a class="nav-link "
              href="<?= $base ?>index.php">Beranda</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link <?= $halamanAktif === 'katalog.php' ? 'active' : '' ?>"
+          <a class="nav-link "
              href="<?= $base ?>katalog.php">Katalog</a>
         </li>
-        <?php if ($sudahLogin): ?>
+        
           <li class="nav-item">
-            <a class="nav-link <?= $halamanAktif === 'index.php' && $base !== '' ? 'active' : '' ?>"
+            <a class="nav-link "
                href="<?= $base ?>admin/index.php"><i class="bi bi-speedometer2"></i> Dasbor</a>
           </li>
           <li class="nav-item">
             <a class="nav-link" href="<?= $base ?>admin/logout.php">
               <i class="bi bi-box-arrow-right"></i> Keluar</a>
           </li>
-        <?php else: ?>
+
           <li class="nav-item">
-            <a class="nav-link <?= $halamanAktif === 'login.php' ? 'active' : '' ?>"
+            <a class="nav-link "
                href="<?= $base ?>admin/login.php"><i class="bi bi-person-lock"></i> Login</a>
           </li>
-        <?php endif; ?>
+
         <li class="nav-item">
           <a class="btn btn-sekunder ms-lg-3" href="<?= $base ?>daftar.php">Daftar Sekarang</a>
         </li>

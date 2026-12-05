@@ -4,10 +4,10 @@
 // dari tabel pelatihan melalui fungsi ambilPelatihan().
 //
 $judulHalaman = 'Beranda';
-// require_once 'functions/init.php';
+require_once 'functions/init.php';
 // $daftarPelatihan = ambilPelatihan();
 include 'includes/header.php';
-// $unggulan = array_slice($daftarPelatihan, 0, 3);
+//  $unggulan = array_slice($daftarPelatihan, 0, 3);
 ?>
 <section class="hero">
   <div class="container">
@@ -28,18 +28,18 @@ include 'includes/header.php';
 <section class="container py-5">
   <h2 class="mb-4">Pelatihan Unggulan</h2>
   <div class="row g-4">
-    <?php foreach ($unggulan as $p): ?>
+
       <div class="col-12 col-md-6 col-lg-4">
         <div class="card kartu-pelatihan h-100">
           <div class="card-body">
-            <span class="badge bg-info mb-2"><?= htmlspecialchars($p['kategori']) ?></span>
-            <h5 class="card-title"><?= htmlspecialchars($p['nama']) ?></h5>
-            <p class="card-text text-muted"><?= $p['durasi'] ?> hari</p>
-            <a href="daftar.php?id=<?= $p['id'] ?>" class="btn btn-sekunder w-100">Daftar</a>
+            <span class="badge bg-info mb-2"></span>
+            <h5 class="card-title"></h5>
+            <p class="card-text text-muted"> hari</p>
+            <a href="daftar.php?id=" class="btn btn-sekunder w-100">Daftar</a>
           </div>
         </div>
       </div>
-    <?php endforeach; ?>
+
   </div>
 </section>
 
