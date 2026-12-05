@@ -2,7 +2,12 @@
 // index.php - Halaman Beranda
 // Pada Bab 3 data diambil dari config/data.php; mulai Bab 6 data diambil
 // dari tabel pelatihan melalui fungsi ambilPelatihan().
-
+//
+$judulHalaman = 'Beranda';
+require_once 'functions/init.php';
+$daftarPelatihan = ambilPelatihan();
+include 'includes/header.php';
+$unggulan = array_slice($daftarPelatihan, 0, 3);
 ?>
 <section class="hero">
   <div class="container">
